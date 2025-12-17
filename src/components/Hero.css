@@ -1,0 +1,138 @@
+.hero {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    background-color: #f0f0f0;
+}
+
+.hero-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+    z-index: 1;
+}
+
+.hero-slide.active {
+    opacity: 1;
+    z-index: 2;
+}
+
+.hero-content {
+    text-align: center;
+    color: #1b1b1b;
+    position: relative;
+    z-index: 3;
+}
+
+/* Updated Metrics based on strict audit */
+.hero-subtitle {
+    font-family: var(--font-body);
+    /* Raleway */
+    font-size: 15px;
+    /* Audit: ~15px */
+    font-weight: 700;
+    /* Audit: 600-700 */
+    letter-spacing: 5px;
+    /* Audit: ~4-5px */
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    color: #1b1b1b;
+}
+
+.hero-title {
+    font-family: var(--font-heading);
+    /* Playfair Display */
+    font-size: 100px;
+    /* Audit: 90-120px */
+    margin-bottom: 40px;
+    /* Audit: ~40px */
+    font-weight: 400;
+    /* Audit: 400 */
+    line-height: 1.1;
+    font-style: normal;
+}
+
+.hero-btn {
+    background: #ffffff;
+    /* Audit: white */
+    border: 1px solid #e1e1e1;
+    /* Audit: light grey */
+    padding: 19px 52px;
+    /* Audit: ~18x45 refined */
+    font-family: var(--font-body);
+    font-size: 11px;
+    /* Audit: 11-12px */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: #1b1b1b;
+    font-weight: 700;
+}
+
+.hero-btn:hover {
+    background: #1b1b1b;
+    color: white;
+    border-color: #1b1b1b;
+}
+
+/* Animations */
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeInUp 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+    /* Smoother easing */
+}
+
+.delay-1 {
+    animation-delay: 0.2s;
+}
+
+.delay-2 {
+    animation-delay: 0.4s;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Arrows */
+.slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 10;
+    color: #1b1b1b;
+    opacity: 0.6;
+    transition: opacity 0.3s;
+    padding: 20px;
+}
+
+.slider-arrow:hover {
+    opacity: 1;
+}
+
+.slider-arrow.left {
+    left: 40px;
+}
+
+.slider-arrow.right {
+    right: 40px;
+}

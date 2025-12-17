@@ -1,0 +1,156 @@
+/* Main Footer Container */
+.footer {
+    background-color: #2b2b2b;
+    /* Dark Grey Background */
+    color: #a4a4a4;
+    padding: 0;
+    font-size: 14px;
+    border-top: none;
+}
+
+/* Top Quote Section */
+.footer-quote-section {
+    background-color: #f2efee;
+    /* Light patterned background */
+    padding: 80px 0;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.footer-quote-section h3 {
+    font-family: var(--font-heading, "Playfair Display", serif);
+    font-size: 32px;
+    font-style: italic;
+    color: #4b4b4b;
+    font-weight: 400;
+}
+
+/* Footer Content Grid */
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    padding: 95px 15px 80px;
+}
+
+.footer-col h4 {
+    color: #ffffff;
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.footer-col p {
+    margin-bottom: 20px;
+    line-height: 26px;
+    color: #a4a4a4;
+}
+
+/* Subscribe Form */
+.subscribe-section {
+    margin-top: 40px;
+}
+
+.subscribe-form {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #444;
+    max-width: 300px;
+}
+
+.subscribe-form input {
+    background: transparent;
+    border: none;
+    color: #a4a4a4;
+    padding: 10px 0;
+    width: 100%;
+    outline: none;
+    font-style: italic;
+}
+
+.subscribe-form button {
+    background: #555;
+    /* Dark button box */
+    border: none;
+    color: white;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+/* Instagram Feed */
+.instagram-feed {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* 3x2 Grid */
+    gap: 0;
+    /* No gap in reference? Or small gap. Assuming no gap based on sleek look */
+}
+
+.instagram-feed .insta-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    opacity: 0.7;
+}
+
+/* Footer Bottom Bar */
+.footer-bottom {
+    background-color: #2b2b2b;
+    padding: 30px 0;
+    border-top: 1px solid #3a3a3a;
+}
+
+.footer-bottom-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-logo-bottom .brand-fleur {
+    font-family: var(--font-heading);
+    font-style: italic;
+    font-size: 24px;
+    color: #ffffff;
+}
+
+.footer-menu {
+    display: flex;
+    gap: 30px;
+}
+
+.footer-menu a {
+    color: #a4a4a4;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+.footer-menu a:hover {
+    color: #ffffff;
+}
+
+.copyright p {
+    font-size: 12px;
+    color: #a4a4a4;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .footer-bottom-content {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}

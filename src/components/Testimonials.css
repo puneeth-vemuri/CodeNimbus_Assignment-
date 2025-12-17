@@ -1,0 +1,38 @@
+.testimonials {
+    position: relative;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    padding: 150px 0;
+}
+
+.testimonials .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.testimonials .content-wrapper {
+    position: relative;
+    z-index: 2;
+}
+
+.quote {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.author {
+    font-family: var(--font-body);
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-style: normal;
+}

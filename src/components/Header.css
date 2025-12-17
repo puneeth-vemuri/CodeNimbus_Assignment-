@@ -1,0 +1,103 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 0;
+    transition: all 0.3s ease;
+    background: transparent;
+    color: #ffffff;
+    /* Default Text: White */
+}
+
+.header.scrolled {
+    background: rgba(255, 255, 255, 0.98);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    padding: 0;
+    color: #1b1b1b;
+    /* Scrolled Text: Dark */
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    height: 100px;
+    transition: height 0.3s ease;
+}
+
+.header.scrolled .header-content {
+    height: 80px;
+}
+
+/* Navigation */
+.main-nav {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.main-nav ul {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+    /* Ensure no bullets */
+}
+
+.main-nav a {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: inherit;
+    /* Inherit form .header (white -> dark) */
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.main-nav a:hover {
+    color: #b2b2b2;
+    /* Light hover initially */
+}
+
+.header.scrolled .main-nav a:hover {
+    color: var(--secondary-color);
+    /* Correct brand color on scroll */
+}
+
+/* Logo */
+.logo img {
+    height: auto;
+    max-height: 45px;
+    /* Adjust based on reference "fleur" text logo size */
+    display: block;
+}
+
+.header.scrolled .logo img {
+    max-height: 40px;
+}
+
+/* Icons */
+.header-icons {
+    display: flex;
+    gap: 25px;
+    color: inherit;
+    /* Inherit from .header */
+}
+
+.header-icons button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: inherit;
+    /* Inherit from parent */
+    transition: transform 0.2s;
+}
+
+.header-icons button:hover {
+    transform: scale(1.1);
+}

@@ -1,0 +1,5 @@
+/* App specific styles can go here if needed, but we'll use modules or styled components mostly. For now, empty or basic. */
+.app {
+  width: 100%;
+  overflow-x: hidden;
+}
