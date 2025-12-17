@@ -3,7 +3,7 @@
 This project is a pixel-perfect clone of the [Fleur](https://fleur.qodeinteractive.com/) website landing page, developed as an assignment for **CodeNimbus**. It demonstrates proficiency in modern React development, precise CSS styling, and responsive layout implementation without relying on external UI libraries for core components.
 
 ## 🚀 Live Demo
-[Link](https://codenimbus-assingment.netlify.app/)]
+[Link](https://codenimbus-assingment.netlify.app/)
 
 ## 🛠️ Tech Stack
 
