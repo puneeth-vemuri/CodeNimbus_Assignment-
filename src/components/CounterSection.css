@@ -1,0 +1,68 @@
+.counter-section {
+    background-color: #ffffff;
+    padding: 80px 0;
+    color: #506a85;
+    /* Darker blue-grey for text */
+    font-family: 'Open Sans', sans-serif;
+    /* Assuming font, can inherit */
+    text-align: center;
+}
+
+.counter-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.counter-item {
+    flex: 1;
+    min-width: 200px;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.counter-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #506a85;
+    font-weight: 100;
+    /* Try to make it look thin */
+}
+
+/* Specific icon adjustments if needed */
+.counter-icon svg {
+    stroke-width: 0.5;
+    /* If SVG allows stroke manipulation */
+}
+
+.counter-number {
+    font-size: 60px;
+    font-weight: 300;
+    margin-bottom: 15px;
+    line-height: 1;
+    color: #506a85;
+}
+
+.counter-label {
+    font-size: 16px;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #8fa0b3;
+    /* Lighter text for label */
+}
+
+@media (max-width: 768px) {
+    .counter-container {
+        flex-direction: column;
+    }
+
+    .counter-item {
+        margin-bottom: 40px;
+    }
+}

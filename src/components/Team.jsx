@@ -14,6 +14,8 @@ const teamMembers = [
 ];
 
 const Team = () => {
+    const [hoveredMemberId, setHoveredMemberId] = React.useState(null);
+
     return (
         <section className="team section container">
             <div className="text-center">
@@ -33,7 +35,13 @@ const Team = () => {
                                 <a href="#"><FaGlobe /></a>
                             </div>
                         </div>
-                        <h4 className="team-name">{member.name}</h4>
+                        <h4
+                            className={`team-name ${hoveredMemberId === member.id ? 'show-contact' : ''}`}
+                            onMouseEnter={() => setHoveredMemberId(member.id)}
+                            onMouseLeave={() => setHoveredMemberId(null)}
+                        >
+                            {hoveredMemberId === member.id ? "Contact" : member.name}
+                        </h4>
                         <p className="team-role">{member.role}</p>
                     </div>
                 ))}

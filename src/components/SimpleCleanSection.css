@@ -1,0 +1,159 @@
+.simple-clean-section {
+    padding: 60px 0 0 0;
+    /* Reduced to move content higher */
+    text-align: center;
+    /* Reverted to center */
+    background-color: #fff;
+    overflow: hidden;
+}
+
+.sc-header {
+    margin-bottom: 150px;
+}
+
+.sc-title {
+    font-size: 30px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    color: #333;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.sc-separator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Center alignment */
+    margin: 20px 0;
+}
+
+.sc-line {
+    width: 30px;
+    height: 1px;
+    background-color: #ccc;
+    margin: 0 10px;
+}
+
+.sc-dot {
+    width: 6px;
+    height: 6px;
+    background-color: #ccc;
+    border-radius: 50%;
+}
+
+.sc-subtitle {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 16px;
+    color: #888;
+    line-height: 1.6;
+    font-style: italic;
+    font-family: 'Playfair Display', serif;
+}
+
+/* Container */
+.sc-images-container {
+    position: relative;
+    height: 600px;
+    /* Adjust as needed */
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    /* Align to bottom */
+}
+
+/* Common Device Styles */
+.sc-device {
+    position: absolute;
+    bottom: 0;
+    transition: all 1s ease-out;
+    opacity: 0;
+    transform: translateX(-50%) translateY(100px);
+    /* Initial state: down and invisible */
+}
+
+/* Center Device (Vertical) */
+.sc-device-center {
+    z-index: 20;
+    left: 50%;
+    width: 500px;
+}
+
+/* Center Animation (0s delay) */
+.simple-clean-section.animate .sc-device-center {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+    transition-delay: 0s;
+}
+
+/* Left Device (Landscape) */
+.sc-device-left {
+    z-index: 10;
+    left: 50%;
+    width: 600px;
+    /* Initial state needs to stick to left side offset */
+    transform: translateX(-50%) translateX(-350px) translateY(100px);
+}
+
+/* Left Animation (0.5s) */
+.simple-clean-section.animate .sc-device-left {
+    opacity: 1;
+    transform: translateX(-50%) translateX(-350px) translateY(0);
+    transition-delay: 0.5s;
+}
+
+/* Right Device (Landscape) */
+.sc-device-right {
+    z-index: 10;
+    left: 50%;
+    width: 600px;
+    /* Initial state needs to stick to right side offset */
+    transform: translateX(-50%) translateX(350px) translateY(100px);
+}
+
+/* Right Animation (0.5s) */
+.simple-clean-section.animate .sc-device-right {
+    opacity: 1;
+    transform: translateX(-50%) translateX(350px) translateY(0);
+    transition-delay: 0.5s;
+}
+
+/* Base Plant Styles */
+.sc-plant {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    z-index: 5;
+    transform-origin: bottom center;
+    width: 600px;
+    transition: all 1s ease-out;
+    opacity: 0;
+}
+
+/* Intersection Right */
+.sc-plant-right {
+    /* Initial: shift down */
+    transform: translateX(-50%) translateX(350px) translateY(50px);
+}
+
+/* Plant Right Animation (1.0s) */
+.simple-clean-section.animate .sc-plant-right {
+    opacity: 1;
+    transform: translateX(-50%) translateX(350px) translateY(-50px);
+    transition-delay: 1.0s;
+}
+
+/* Intersection Left */
+.sc-plant-left {
+    transform: translateX(-50%) translateX(-350px) translateY(50px) scaleX(-1);
+}
+
+/* Plant Left Animation (1.0s) */
+.simple-clean-section.animate .sc-plant-left {
+    opacity: 1;
+    transform: translateX(-50%) translateX(-350px) translateY(-50px) scaleX(-1);
+    transition-delay: 1.0s;
+}
